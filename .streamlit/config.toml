@@ -1,0 +1,15 @@
+[server]
+sslCertFile = "certs/cert.pem"
+sslKeyFile = "certs/key.pem"
+enableStaticServing = true
+
+[client]
+toolbarMode = "viewer"
+showSidebarNavigation = false
+
+[theme]
+base = "light"
+primaryColor = "#0F766E"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
