@@ -1,0 +1,23 @@
+# Add these lines to the .env of your app folder. Never share .env.
+
+# ---- your PostgreSQL server
+DB_HOST=127.0.0.1
+DB_PORT=5432
+DB_NAME=cr3_case1
+DB_USER=cr3_case1
+# invent a password for this app's database user; "python manage.py setup-db" creates the user with it
+DB_PASSWORD=
+
+# ---- privacy: shown in the notice, so use real details
+COMPANY_NAME=Riverside Gadgets
+PRIVACY_CONTACT_ROLE=
+PRIVACY_CONTACT_PHONE=
+PRIVACY_CONTACT_EMAIL=
+# who answers the AI chat, and where, for example: OpenAI (United States)
+AI_RECIPIENT=
+# a long random secret: python manage.py new-key
+PRIVACY_KEY=
+
+# ---- how long records are kept, in days (your decision; the notice shows these numbers)
+LOG_DAYS=90
+CONSENT_DAYS=730
