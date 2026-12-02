@@ -248,9 +248,9 @@ the real-model run is performed.
 
 This project uses the MIT License.
 
-## Your existing agent has a related gap
+## existing agent has a related gap
 
-`lookup` in your `graph.py` returns **any** order whose number is typed, whoever it belongs to. This chat does not use
+`lookup` in  `graph.py` returns **any** order whose number is typed, whoever it belongs to. This chat does not use
 that step, but your staff app does. To close it, add after the `tools.find_order(...)` line:
 
 ```python
